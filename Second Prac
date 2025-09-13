@@ -37,11 +37,12 @@ public class Sigmax3 {
    
    System.out.println ("Discounted Amount to Pay: "+DiscountedAMT);
    System.out.println ("--THANK YOU FOR SHOPPING WITH US--");
+
    /* This is my sigma signature code!! THINGS TO REMEMBER:
 Scanner namehere= new Scanner (System.in);
 To start: double, call out variable=namehere.nextDouble;
-String, Variable=next.Line;
-Int, Variable=next.Int;
+String, Variable= namehere.nextLine;
+Int, Variable= namehere.nextInt;
 
    
    *\
