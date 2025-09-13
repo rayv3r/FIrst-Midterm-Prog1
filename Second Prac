@@ -1,0 +1,51 @@
+package com.mycompany.sigmax3;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author Rayver
+ */
+public class Sigmax3 {
+
+    public static void main(String[] args) {
+        Scanner Sgma = new Scanner (System.in);
+        
+    double v1=0, v2=0, v3=0, Discount= 0.15, DiscountedAMT=0;
+    int v4=0;
+    String balls = ("");
+    
+    System.out.print ("What is your order: ");
+    
+   balls =Sgma.nextLine();
+   
+   System.out.print ("Price per unit: ");
+   
+   v1 = Sgma.nextDouble();
+   
+   System.out.print ("Quantity: ");
+   
+   v2= Sgma.nextDouble();
+   v3= v2*v1;
+   
+   System.out.println ("Amount Due: "+v3);
+   System.out.println ("--MEMBERSHIP DISCOUNT--");
+   System.out.println ("Discount Percentage: 15%");
+   
+   DiscountedAMT= (v3*Discount);
+   DiscountedAMT= v3-DiscountedAMT;
+   
+   System.out.println ("Discounted Amount to Pay: "+DiscountedAMT);
+   System.out.println ("--THANK YOU FOR SHOPPING WITH US--");
+   /* This is my sigma signature code!! THINGS TO REMEMBER:
+Scanner namehere= new Scanner (System.in);
+To start: double, call out variable=namehere.nextDouble;
+String, Variable=next.Line;
+Int, Variable=next.Int;
+
+   
+   *\
+   
+   
+    }
+}
